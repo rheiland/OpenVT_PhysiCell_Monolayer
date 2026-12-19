@@ -1,0 +1,18 @@
+{
+  "title": "PhysiCell monolayer for OpenVT",
+  "upload_type": "software",
+  "description": "<p>PhysiCell implementation of the growing monolayer reference model for OpenVT.</p>",
+  "creators": [
+    {
+      "name": "Heiland, Randy",
+      "affiliation": "Michigan State University College of Human Medicine",
+      "orcid": "0000-0002-7440-2905"
+    }
+  ],
+  "keywords": [
+    "agent-based modeling",
+    "multicellular modeling"
+  ],
+  "notes": "See the README.md in the root directory of the .zip for instructions, license, etc.."
+}
+
