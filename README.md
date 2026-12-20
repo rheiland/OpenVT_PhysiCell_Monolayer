@@ -24,15 +24,25 @@ In a simple model leading up to the monolayer model, we have 11 cells along the 
 Each cell overlaps its neighbor by a radius length (R=5) at t=0 and then the model undergoes 
 its normal relaxation (repulsion only, there's no cell-cell adhesion).
 
-The time to reach 90% relaxed width will represent a cell cycle duration (when cell division would occur). However, based on early results, we eventually chose to use 5x this duration time.
+The time to reach 90% relaxed width will represent a cell cycle duration (when cell division would occur). However, based on early results, we eventually chose to use 5x this duration time to be 1 T (a calibrated unit of time).
 
 ```
 $ make load PROJ=cells11_final
 $ make 
-$ project  
+$ project
+```
 
-This will run the simulation and exit when the calibrated time is greater than 10.
+The `project` executable (you may need `.exe` suffix on Windows) will, by default, load the model configuration 
+file `config/PhysiCell_settings.xml` and run the simulation. The 11 horizontally-aligned, compressed cells will 
+simply repel from one another and come to equilibrium. 
+When the cells have reached 90% of their "relaxed" (each cell just touching its neighbor(s)) state, the time (in PhysiCell "min" units) will will become 1 T in our agreed-upon calibrated time units. This (PhysiCell) time (for the 1 T calibrated time) is written to an output file:
+```
+$ more output_11cells/time_90pct.txt
+88.7
+```
+When the simulation reaches a calibrated T > 10, it exits. This "time to reach 90% relaxation" is used to determine the duration for a cell cycle in the full, growing monolayer model. After some experimenting, it was determined to use 5x 1 T units for a cell cycle. So for PhysiCell, we use `5 * 88.7 = 443.5` PhysiCell mins. This is used in later configuration files.
 
+```
 $ python analysis/plot_11cells_crop.py 887
 (generates pc_plot_11cells.csv)
 ```
