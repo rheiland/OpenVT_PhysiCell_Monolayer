@@ -1,0 +1,36 @@
+(base) ~/git/OpenVT_PhysiCell_Monolayer/results$ ll          
+total 646416
+-rw-r--r--@ 1 heiland  staff    323364 Dec 18 17:22 beta_time_10K_final.png
+-rw-r--r--  1 heiland  staff      2285 Dec 18 17:22 beta_time_10K.csv
+-rw-r--r--@ 1 heiland  staff     21211 Dec 18 17:22 beta_time_10K.png
+-rw-r--r--@ 1 heiland  staff    332202 Dec 18 17:22 gamma_time_10K_final.png
+-rw-r--r--  1 heiland  staff      2362 Dec 18 17:22 gamma_time_10K.csv
+-rw-r--r--@ 1 heiland  staff     20459 Dec 18 17:22 gamma_time_10K.png
+-rw-r--r--@ 1 heiland  staff   1879591 Dec 18 17:22 montage.jpg
+-rw-r--r--  1 heiland  staff      3161 Dec 18 17:22 pc_plot_11cells.csv
+-rw-r--r--  1 heiland  staff     53382 Dec 18 17:22 pc_plot_21cells_width.csv
+-rw-r--r--  1 heiland  staff  23964993 Dec 18 17:22 pc_series_b0.0_g0.0026.zip
+-rw-r--r--  1 heiland  staff  25427250 Dec 18 17:22 pc_series_b0.0_g0.317.zip
+-rw-r--r--  1 heiland  staff  29730738 Dec 18 17:22 pc_series_b0.0_g0.7266.zip
+-rw-r--r--  1 heiland  staff  29399808 Dec 18 17:22 pc_series_b0.0_g0.887.zip
+-rw-r--r--  1 heiland  staff  29086168 Dec 18 17:22 pc_series_b0.0_g0.933.zip
+-rw-r--r--  1 heiland  staff  15079074 Dec 18 17:22 pc_series_b0.663_g0.0.zip
+-rw-r--r--  1 heiland  staff  25073185 Dec 18 17:22 pc_series_b0.925_g0.0.zip
+-rw-r--r--  1 heiland  staff  30510779 Dec 18 17:22 pc_series_b0.9889_g0.0.zip
+-rw-r--r--  1 heiland  staff  29780830 Dec 18 17:22 pc_series_b0.9976_g0.0.zip
+-rw-r--r--  1 heiland  staff  30307665 Dec 18 17:22 pc_series_b0.9992_g0.0.zip
+-rw-r--r--  1 heiland  staff    882335 Dec 18 17:22 physicell_10K_b0_g0.0026.csv
+-rw-r--r--  1 heiland  staff    992559 Dec 18 17:22 physicell_10K_b0_g0.317.csv
+-rw-r--r--  1 heiland  staff    986226 Dec 18 17:22 physicell_10K_b0_g0.7266.csv
+-rw-r--r--  1 heiland  staff    985523 Dec 18 17:22 physicell_10K_b0_g0.887.csv
+-rw-r--r--  1 heiland  staff    985056 Dec 18 17:22 physicell_10K_b0_g0.933.csv
+-rw-r--r--  1 heiland  staff      2309 Dec 18 17:22 physicell_beta_time_10K.csv
+-rw-r--r--@ 1 heiland  staff    632831 Dec 18 17:22 physicell_beta0_final.png
+-rw-r--r--@ 1 heiland  staff    404309 Dec 18 17:22 physicell_beta0_final4.png
+-rw-r--r--@ 1 heiland  staff    516731 Dec 18 17:22 physicell_beta0_final5.png
+-rw-r--r--  1 heiland  staff      2362 Dec 18 17:22 physicell_gamma_time_10K.csv
+-rw-r--r--@ 1 heiland  staff    585363 Dec 18 17:22 physicell_gamma0_final.png
+-rw-r--r--@ 1 heiland  staff    360088 Dec 18 17:22 physicell_gamma0_final4.png
+-rw-r--r--@ 1 heiland  staff    467570 Dec 18 17:22 physicell_gamma0_final5.png
+-rw-r--r--  1 heiland  staff  52103086 Dec 18 17:22 PhysiCell_MonolayerGrowth_1000_Data.zip
+(base) ~/git/OpenVT_PhysiCell_Monolayer/results$ 
