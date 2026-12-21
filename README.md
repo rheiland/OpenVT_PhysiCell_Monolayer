@@ -87,6 +87,9 @@ Terminology:
 For this part of the project, we run 100 replicates of a growing monolayer, with no contact inhibition, up to 1000 cells. 
 ```
 <path-to-root>/cdf_100x1000$ python ../beta/param_00_1000cells_cell_area.py ../project
+...
+Your output results will appear in these directories:
+    ['bg00_cells1000_0',  ... ,'bg00_cells1000_99']
 ```
 
 We then generate a probability density function and cumulative density function for both gamma and beta.
