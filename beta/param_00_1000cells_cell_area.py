@@ -1,8 +1,11 @@
-# This script provides simple parameter exploration functionality. The script creates
-# a new folder (subdirectory) for each set of parameters, makes changes to a default 
-# configuration (.xml) file using specified parameter values (in an accompanying .txt file),
-# copies the new config file into the new folder, then
-# runs the simulation (in the background) which writes results into the new folder.
+# This script generates 100 runs of a monolayer with 1000 cells, but no contact inhibition. 
+# It is intended to be run from the "cdf_100x1000" directory:
+#    ~/<path_to_repo>/cdf_100x1000$ python ../beta/param_00_1000cells_cell_area.py ../project
+# 
+# It will create a new folder (subdirectory) for each run. The Python script assumes the
+# "monolayer_linear_growth.xml" configuration file exists (which it does).
+# 
+# The simulations run in the background.
 # 
 
 import xml.etree.ElementTree as ET

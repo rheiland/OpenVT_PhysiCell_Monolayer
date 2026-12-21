@@ -1,12 +1,14 @@
 Rf. monolayer_linear_growth.xml
 
+~/git/PhysiCell_monolayer/cdf_100x1000$ python ../beta/param_00_1000cells_cell_area.py ../project 
+
 '''
 Key params:
 "full" save interval=30 (for time series)
 "full" save interval=720 (if only care about final, 1000 cells, results, e.g., for the PDF/CDF)
 cell mechanics: rel max adhesion dist=1.25  ("rmad")
 user param: rest_length_factor= 1.05   ("rlf")
-user param: cycle_duration= 443.5
+user param: cycle_duration= 443.5 (=88.7 * 5)
 
 NOTE! be sure to use <random_seed>system_clock</random_seed> in the config file.
 (base) M1P~/git/PhysiCell_monolayer/cdf_1000cells_final$ python ../beta/param_00_1000cells_cell_area.py ../project 
