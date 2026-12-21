@@ -92,11 +92,16 @@ Your output results will appear in these directories:
     ['bg00_cells1000_0',  ... ,'bg00_cells1000_99']
 ```
 
-We then generate a probability density function and cumulative density function for both gamma and beta.
+We then generate a probability density function and cumulative density function for both gamma and beta. From the root directory, run:
+```
+$ python beta/all_CDF_percentiles.py 100 cdf_100x1000  bg00_cells1000_ f_i
+$ python beta/all_CDF_percentiles.py 100 cdf_100x1000  bg00_cells1000_ a_i
+```
+
+Using plotting scripts from Dr. Domenic Germano (@DGermano8), we obtain nicer plots for a manuscript:
 
 <img src="images/pdf_cdf_gamma_beta.png" width="600" />
 <img src="images/cells1000_radii_gamma_beta.png" width="600" />
-(Thanks to Dr. Domenic Germano (@DGermano8) for the nice plotting scripts!)
 
 ## Time to reach for 10000 cells for varying beta, gamma
 <img src="images/beta_time_10K_final.png" width="400" /><img src="images/gamma_time_10K_final.png" width="400" />
