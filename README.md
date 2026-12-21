@@ -72,12 +72,24 @@ $ make load PROJ=cells_1000_final
 $ make 
 $ project  
 ```
+Once again, this uses `config/PhysiCell_settings.xml` by default. In that file, we set the gamma and beta thresholds=0 (seen here using the Unix `grep`):
+```
+$ grep gamma config/PhysiCell_settings.xml 
+        <gamma_threshold type="double" units="" description="">0</gamma_threshold>
+$ grep beta config/PhysiCell_settings.xml
+        <beta_threshold type="double" units="" description="">0</beta_threshold>
+```
 
 Terminology:
 * gamma - fraction of a cell's surface that is free (not overlapping with neighbor cells)
 * beta - fraction of a cell's area that is free (not overlapping with neighbor cells)
 
-For this part of the project, we ran 100 replicates of a growing monolayer, with no contact inhibition, up to 1000 cells. We then generate a probability density function and cumulative density function for both gamma and beta.
+For this part of the project, we run 100 replicates of a growing monolayer, with no contact inhibition, up to 1000 cells. 
+```
+<path-to-root>/cdf_100x1000$ python ../beta/param_00_1000cells_cell_area.py ../project
+```
+
+We then generate a probability density function and cumulative density function for both gamma and beta.
 
 <img src="images/pdf_cdf_gamma_beta.png" width="600" />
 <img src="images/cells1000_radii_gamma_beta.png" width="600" />
