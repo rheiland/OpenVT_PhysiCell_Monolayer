@@ -463,10 +463,11 @@ void custom_volume_function( Cell* pCell, Phenotype& phenotype, double dt )
 
     if (pCell->custom_data["cell_area"] >= area_norm_rand)  
     {
-        #pragma omp critical
-        {
-            pCell->divide();
-        }
+        // Don't call divide() here: this runs inside the core's parallel loop over
+        // all_cells, and divide() push_backs into all_cells (and the agent grid),
+        // which can reallocate the vector while other threads are reading it.
+        // Flag it instead; the core divides flagged cells serially after the loop.
+        pCell->flag_for_division();
     }
 }
 
