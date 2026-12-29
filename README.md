@@ -16,6 +16,8 @@ This monolayer project has distinct, but related, sub-projects:
   </ul>
 </ul>
 
+<!-- ========================================================================= -->
+---
 ## Simple mechanical relaxation
 
 ### 11 and 21 cells, simple relaxation
@@ -64,6 +66,7 @@ $ python analysis/plot_21cells_crop.py 1440
 <img src="images/mechanics_cells21_relax_2026-04-22.gif" width=400/>
 
 <hr>
+<!-- ========================================================================= -->
 
 ## Replicates for 1000 cells with no contact inhibition
 
@@ -92,22 +95,34 @@ Your output results will appear in these directories:
     ['bg00_cells1000_0',  ... ,'bg00_cells1000_99']
 ```
 
+Next, we run a sequence of commands, bundled in a shell script, to generate .csv files containing relevant data (`x_pos,y_pos,radius_i,f_i,a_i`) and zip them together to upload for comparative analysis with other frameworks.
+```
+<path-to-root>/cdf_100x1000$ sh create_csv_zip.sh
+```
+
+Optionally, run a plotting script (from Dr. Domenic Germano (@DGermano8)), to see both PDF and CDF plots, and snapshots of the monolayer cells:
+```
+<path-to-root>/cdf_100x1000$ python ../analysis/cdf.py 100
+```
+
+<img src="images/pdf_cdf_gamma_beta_v2.png" width="600" />
+<img src="images/cells1000_radii_gamma_beta_v2.png" width="600" />
+
 We then generate a probability density function and cumulative density function for both gamma and beta. From the root directory, run:
+
 ```
 $ python beta/all_CDF_percentiles.py 100 cdf_100x1000  bg00_cells1000_ f_i
 $ python beta/all_CDF_percentiles.py 100 cdf_100x1000  bg00_cells1000_ a_i
 ```
-
-Using plotting scripts from Dr. Domenic Germano (@DGermano8), we obtain nicer plots for a manuscript:
-
-<img src="images/pdf_cdf_gamma_beta.png" width="600" />
-<img src="images/cells1000_radii_gamma_beta.png" width="600" />
-
+<!-- ========================================================================= -->
+---
 ## Time to reach for 10000 cells for varying beta, gamma
 <img src="images/beta_time_10K_final.png" width="400" /><img src="images/gamma_time_10K_final.png" width="400" />
 
 [gamma_time_10K.csv](results/gamma_time_10K.csv), [beta_time_10K.csv](results/beta_time_10K.csv)
 
+<hr>
+<!-- ========================================================================= -->
 
 ## 10000 cells with contact inhibition
 
