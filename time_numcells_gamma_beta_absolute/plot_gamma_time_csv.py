@@ -5,7 +5,10 @@ csv_file = "gamma_time_10K.csv"
 
 gvals = []
 tvals = []
-critical_times = [15, 27, 68, 543]
+# critical_times = [15, 27, 68, 543]
+# critical_times = [15, 27, 68, 136, 271, 543]   # factor: 1.1, 2,5, 10, 20, 40
+critical_times = [15, 27, 68, 136, 271]   # factor: 1.1, 2,5, 10, 20, 40
+
 print(f"  critical_times = {critical_times}")
 with open(csv_file, newline='') as f:
     reader = csv.DictReader(f)
